@@ -1,26 +1,26 @@
 {
-  "updatedAt": "2026-12-09T01:25:50Z",
+  "updatedAt": "2026-12-09T13:31:07Z",
   "source": "TDX Road/Traffic/Live/VD",
   "cities": {
     "Taipei": {
-      "sampleCount": 1603,
-      "avgSpeedKmh": 44.3
+      "sampleCount": 1498,
+      "avgSpeedKmh": 46.5
     },
     "Taoyuan": {
-      "sampleCount": 550,
-      "avgSpeedKmh": 42.3
+      "sampleCount": 500,
+      "avgSpeedKmh": 45.1
     },
     "Taichung": {
       "sampleCount": 0,
       "avgSpeedKmh": null
     },
     "Tainan": {
-      "sampleCount": 9,
-      "avgSpeedKmh": 45.7
+      "sampleCount": 4,
+      "avgSpeedKmh": 65
     },
     "Kaohsiung": {
-      "sampleCount": 248,
-      "avgSpeedKmh": 47.6
+      "sampleCount": 208,
+      "avgSpeedKmh": 47.7
     }
   }
 }
